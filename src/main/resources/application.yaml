@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/DesktopsDB
+  application:
+    name: Desktop
+
+server:
+  port: 3000
